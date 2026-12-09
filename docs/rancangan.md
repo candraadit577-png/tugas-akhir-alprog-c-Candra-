@@ -3,9 +3,9 @@
 
 ## Lampiran flowchart terdapat pada pdf di bawah 
 
-[Klik di sini untuk membuka PDF](bismillah.pdf)
+[Klik di sini untuk membuka PDF](flowchart.pdf)
 
-![Preview PDF](bismillah.pdf)
+![Preview PDF](flowchart.pdf)
 
 ### SISTEM JATAH AIR MINERAL
 

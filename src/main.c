@@ -226,7 +226,7 @@ void menuMahasiswa(int index) {
     int pilih;
 
     do {
-        printf("\n=== MENU MAHASISWA ===\n");
+        printf("\n=== MENU MAHASISWA ===\n");8
         printf("1. Cek Jatah Air\n");
         printf("2. Ambil Air\n");
         printf("3. Logout\n");

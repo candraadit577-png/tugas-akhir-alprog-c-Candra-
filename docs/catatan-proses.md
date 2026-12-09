@@ -2,7 +2,7 @@
 ## 29 November-7 Desember
 
 
-## atatan Proses Pembuatan Program
+## catatan Proses Pembuatan Program
 **Periode 29 November – 7 Desember 2026**
 
 | Tanggal | Tahapan | Penjelasan Kegiatan |

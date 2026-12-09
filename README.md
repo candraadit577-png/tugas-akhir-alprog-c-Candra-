@@ -1,6 +1,6 @@
 # Readme
 ## Candra aditiya MKB 1B
-## Pengelolaan Jatah Air Mineral Harian 
+## Pengelolaan Air Mineral Harian Di Kampus
 
 ### Masalah
 fasilitas air mineral gratis perlu dikelola dengan baik agar dapat dimanfaatkan oleh seluruh mahasiswa upi purwakrta secara adil dan merata. Apabila pengambilan air tidak memiliki sistem pencatatan dan pembatasan, terdapat potensi pengambilan yang tidak terkontrol, kesulitan dalam memantau jumlah penggunaan, serta ketidakmerataan pemanfaatan fasilitas.
@@ -51,7 +51,7 @@ Menyimpan NIM, Password, total pengambilan, dan sisa jatah.
 
 Fungsi Searching
 ```c
-vid searching(...)
+void searching(...)
 ```
 Fungsi Sorting
 ```c
@@ -139,5 +139,6 @@ Dokumen pendukung pengembangan proyek dapat diakses melalui tautan berikut:
 | Catatan Proses | [catatan-proses.md](docs/catatan-proses) |
 | Pernyataan Penggunaan AI | [penggunaan-ai.md](docs/penggunaan-ai.md) |
 
+
 ## Vidio Presentasi 
-### Vidio belum tersedia
+### [Teks Link](https://youtu.be/Wgjd0a677u4?si=6yaso0-osKPznaWw)
