@@ -1,0 +1,37 @@
+CONTOH DATA
+NIM	     Password	Total diambil	  Sisa jatah	Tanggal
+2401001  CANDRA09	100 ml	          200 ml	  08-12-2026
+2401002	 budi123	250 ml	          50 ml	      08-12-2026
+2401003	 andi123	150 ml	          150 ml	  08-12-2026
+2401004	 siti123	300 ml	          0 ml	      08-12-2026
+2401005	 dina123	50 ml	          250 ml	  08-12-2026
+
+
+Contoh pengujian kondisi program
+
+No.	Skenario input	                 Hasil yang diharapkan
+1	Registrasi NIM baru	             Registrasi berhasil
+2	Registrasi NIM yang sama	     NIM sudah terdaftar
+3	Login dengan password benar	     Login berhasil
+4	Login dengan password salah	     NIM atau password salah
+5	Mengambil air 100 ml	         Pengambilan berhasil
+6	Mengambil air 0 ml	             Jumlah tidak valid
+7	Mengambil air 400 ml	         Pengambilan melebihi jatah
+8	Searching NIM terdaftar          Data ditemukan
+9	Searching NIM tidak terdaftar	 Data tidak ditemukan
+
+CONTOH SORTING
+=== HASIL SORTING ===
+NIM: 2401004 | Diambil: 300 ml | Sisa: 0 ml
+NIM: 2401002 | Diambil: 250 ml | Sisa: 50 ml
+NIM: 2401003 | Diambil: 150 ml | Sisa: 150 ml
+NIM: 2401001 | Diambil: 100 ml | Sisa: 200 ml
+NIM: 2401005 | Diambil: 50 ml | Sisa: 250 ml
+
+
+CONTOH SEARCHING 
+Masukkan NIM yang dicari: 2401003
+Data ditemukan!
+NIM: 2401003
+Total diambil: 150 ml
+Sisa jatah: 150 ml
